@@ -1,5 +1,6 @@
 <!--### Hi there 👋-->
-[![kalebpc GitHub stats](https://github-readme-stats.vercel.app/api?username=kalebpc&show_icons=true&theme=transparent&hide=stars,contribs)](https://github.com/anuraghazra/github-readme-stats)
+<!--[![kalebpc GitHub stats](https:)-->
+<img width="319" height="180" alt="image" src="https://github.com/user-attachments/assets/3bdcdef6-ed62-4024-8608-d04381b0430b" />
 <!--
 **kalebpc/kalebpc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
