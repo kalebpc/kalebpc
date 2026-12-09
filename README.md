@@ -19,7 +19,9 @@
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/kalebpc?tab=repositories">
+        <!--
         <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalebpc&layout=compact&theme=dark&title_color=00f260&text_color=ffffff&bg_color=0d1117&hide_border=true" alt="Top Languages" />
+        -->
         <br/>
         <b>🛠️ More Projects</b>
         <br/>
@@ -53,7 +55,9 @@
 ### 📊 GitHub Stats
 
 <p align="center">
+  <!--
   <img src="https://github-readme-stats.vercel.app/api?username=kalebpc&show_icons=true&theme=dark&title_color=00f260&icon_color=0575E5&bg_color=0d1117&hide_border=true&count_private=true" alt="Kaleb's Stats" />
+  -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=kalebpc&theme=dark&fire=00f260&ring=0575E5&background=0d1117&hide_border=true" alt="Streak Stats" />
 </p>
 
@@ -71,7 +75,9 @@
 ### 📫 Connect With Me
 
 <p align="center">
-  <a href="https://garages.cc" target="_blank">
+    <!--
+    <a href="https://garages.cc" target="_blank">
+    -->
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=about.me&logoColor=white" alt="Portfolio" />
   </a>
 </p>
