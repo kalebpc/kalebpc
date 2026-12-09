@@ -71,7 +71,8 @@
 </p>
 <!--
 ---
-
+-->
+<!--
 ### 📫 Connect With Me
 
 <p align="center">
@@ -79,8 +80,9 @@
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=about.me&logoColor=white" alt="Portfolio" />
   </a>
 </p>
-
+-->
 <!-- FOOTER -->
+<!--
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0575E5,100:00f260&height=100&section=footer" alt="Footer" />
 </p>
